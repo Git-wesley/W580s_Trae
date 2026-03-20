@@ -1,0 +1,26 @@
+#MicroXplorer Configuration File
+#MXCHIP: STM32F407VGTx
+#MCD: STM32CubeMX - 6.0.1
+#Generated: 2026-03-20 09:00:00
+#Configuration]
+
+#Pins configuration
+Pins=PA9-PA10,PC0-PC2,PC14-PC15,PB3-PB8,PB10-PB15,PD6-PD13,PD0-PD1,PE10-PE15
+
+#Clock configuration
+ClockConfiguration=HSE-25MHz
+
+#USART1 configuration
+USART1=Enabled
+USART1_BaudRate=256000
+USART1_WordLength=8
+USART1_StopBits=1
+USART1_Parity=No
+
+#GPIO configuration
+GPIO=PC0-Output,PC1-Output,PC2-Output
+GPIO=PB8-Output,PB7-Output,PB6-Output,PB5-Output,PB4-Output,PB3-Output
+GPIO=PD7-Output,PD6-Output,PD13-Output,PD12-Output,PD11-Output,PD10-Output,PD9-Output,PD8-Output
+GPIO=PC14-Output,PC15-Output
+GPIO=PE10-Input,PE11-Input,PE12-Input,PE13-Input,PE14-Input,PE15-Input
+GPIO=PB10-Input,PB11-Input,PB12-Input,PB13-Input,PB14-Input,PB15-Input
